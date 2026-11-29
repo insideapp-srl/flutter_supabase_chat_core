@@ -1,3 +1,21 @@
+## [2.0.2] - 2026-11-29
+#### [@rickypid](https://github.com/rickypid)
+
+Maintenance release: no API or database changes.
+
+### Dependencies
+
+* Raised the minimum versions to the latest compatible releases:
+  `flutter_chat_core: ^2.9.1` (was `^2.9.0`), `supabase_flutter: ^2.18.3`
+  (was `^2.17.2`) and `uuid: ^4.6.0` (was `^4.5.1`). SDK constraints are
+  unchanged (Dart `>=3.9.0`, Flutter `>=3.35.0`).
+* Example: `file_picker: ^13.4.1`, `http: ^1.6.0`, `image_picker: ^1.2.4`,
+  `record: ^7.2.0`, `supabase_flutter: ^2.18.3` and `uuid: ^4.6.0`.
+
+### Docs
+
+* README footer aligned with the other InsideApp packages ("Powered by InsideApp").
+
 ## [2.0.1] - 2026-11-18
 #### [@rickypid](https://github.com/rickypid)
 
