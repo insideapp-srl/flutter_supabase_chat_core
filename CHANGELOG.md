@@ -1,3 +1,15 @@
+## [2.0.3] - 2026-11-30
+#### [@rickypid](https://github.com/rickypid)
+
+Patch release: no API or database changes.
+
+### Fixed
+
+* `rooms(filter:)`, `users(filter:)` and `searchMessages()` use `*` instead
+  of `%` as the `ilike` wildcard, as recommended by PostgREST: `%` is the
+  URL-encoding escape character and could be mangled on its way to the
+  server.
+
 ## [2.0.2] - 2026-11-29
 #### [@rickypid](https://github.com/rickypid)
 
