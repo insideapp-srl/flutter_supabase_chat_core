@@ -826,7 +826,7 @@ class SupabaseChatCore {
           .from(config.roomsViewName)
           .select();
       if (filter != null && filter.trim().isNotEmpty) {
-        query = query.ilike('name', '%${filter.trim()}%');
+        query = query.ilike('name', '*${filter.trim()}*');
       }
       query = config.roomsQueryFilter?.call(query) ?? query;
       final rows = await query
@@ -1008,7 +1008,7 @@ class SupabaseChatCore {
       for (final word in (filter ?? '').trim().split(RegExp(r'\s+'))) {
         if (word.isEmpty) continue;
         final value =
-            '"%${word.replaceAll(r'\', r'\\').replaceAll('"', r'\"')}%"';
+            '"*${word.replaceAll(r'\', r'\\').replaceAll('"', r'\"')}*"';
         query = query.or('firstName.ilike.$value,lastName.ilike.$value');
       }
       if (excludeLoggedUser) query = query.neq('id', uid);
@@ -1126,7 +1126,7 @@ class SupabaseChatCore {
           .from(config.messagesViewName)
           .select()
           .eq('roomId', roomId)
-          .ilike('text', '%$trimmed%')
+          .ilike('text', '*$trimmed*')
           .order('createdAt', ascending: false)
           .limit(limit);
       return rows.map(messageFromRow).toList();
