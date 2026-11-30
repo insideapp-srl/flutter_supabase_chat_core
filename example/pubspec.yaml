@@ -5,7 +5,7 @@ description: >
   and online status on Supabase, with the Flyer Chat UI.
 publish_to: 'none'
 
-version: 2.0.1
+version: 2.0.2
 
 environment:
   sdk: '>=3.13.0 <4.0.0'
@@ -15,7 +15,7 @@ dependencies:
   audioplayers: ^6.8.1
   cupertino_icons: ^2.0.0
   faker: ^2.2.0
-  file_picker: ^13.1.0
+  file_picker: ^13.4.1
   file_saver: ^0.7.0
   flutter:
     sdk: flutter
@@ -30,16 +30,16 @@ dependencies:
   flyer_chat_file_message: ^2.4.1
   flyer_chat_image_message: ^2.3.1
   flyer_chat_text_message: ^2.6.1
-  http: ^1.4.0
-  image_picker: ^1.1.2
+  http: ^1.6.0
+  image_picker: ^1.2.4
   material_ui: ^1.11.1
   open_filex: ^5.0.0
   path_provider: ^2.1.5
   # Reads the callbacks `Chat` provides to its composer (see ChatComposer).
   provider: ^6.1.5
-  record: ^7.1.1
-  supabase_flutter: ^2.9.1
-  uuid: ^4.5.1
+  record: ^7.2.0
+  supabase_flutter: ^2.18.3
+  uuid: ^4.6.0
 
 
 dev_dependencies:
