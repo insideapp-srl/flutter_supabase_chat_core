@@ -1,3 +1,15 @@
+## [2.1.0] - 2026-12-10
+#### [@rickypid](https://github.com/rickypid)
+
+Minor release: no database changes, the new parameters are optional.
+
+### Added
+
+* `uploadAsset()` and `uploadUserAvatar()` accept `metadata`, stored as the
+  object's `user_metadata` in Storage. It lets an app mark an attachment as
+  pending until the message that uses it is sent, so a server-side job can
+  remove the attachments of messages never sent.
+
 ## [2.0.3] - 2026-11-30
 #### [@rickypid](https://github.com/rickypid)
 

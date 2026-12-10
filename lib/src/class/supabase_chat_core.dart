@@ -358,11 +358,16 @@ class SupabaseChatCore {
 
   /// Uploads an attachment to [room]'s folder in the chat assets bucket and
   /// returns its URL and detected MIME type.
+  ///
+  /// [metadata] is stored as the object's `user_metadata` in Storage, e.g. to
+  /// mark an upload as pending until the message that uses it is sent, so a
+  /// server-side job can remove the attachments of messages never sent.
   Future<UploadAssetResult> uploadAsset(
     ChatRoom room,
     String assetName,
-    Uint8List bytes,
-  ) => _guard('uploadAsset', () async {
+    Uint8List bytes, {
+    Map<String, String>? metadata,
+  }) => _guard('uploadAsset', () async {
     final mimeType = lookupMimeType(assetName, headerBytes: bytes);
     final path = generateRoomAssetPath(room, assetName);
     await client.storage
@@ -370,7 +375,7 @@ class SupabaseChatCore {
         .uploadBinary(
           path,
           bytes,
-          fileOptions: FileOptions(contentType: mimeType),
+          fileOptions: FileOptions(contentType: mimeType, metadata: metadata),
         );
     return UploadAssetResult(
       url: getAssetUrl(path),
@@ -381,10 +386,13 @@ class SupabaseChatCore {
 
   /// Uploads [bytes] as the logged-in user's avatar, stores its URL on the
   /// user's profile and returns the upload result.
+  ///
+  /// [metadata] is stored as the object's `user_metadata` in Storage.
   Future<UploadAssetResult> uploadUserAvatar(
     String fileName,
-    Uint8List bytes,
-  ) async {
+    Uint8List bytes, {
+    Map<String, String>? metadata,
+  }) async {
     final uid = _requireUserId('uploadUserAvatar');
     return _guard('uploadUserAvatar', () async {
       final mimeType = lookupMimeType(fileName, headerBytes: bytes);
@@ -394,7 +402,7 @@ class SupabaseChatCore {
           .uploadBinary(
             path,
             bytes,
-            fileOptions: FileOptions(contentType: mimeType),
+            fileOptions: FileOptions(contentType: mimeType, metadata: metadata),
           );
       final url = getAssetUrl(path, bucket: config.userAvatarsBucket);
       await client
