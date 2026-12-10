@@ -437,6 +437,19 @@ void main() {
       );
     });
 
+    test('attachments keep the metadata passed to the upload', () async {
+      final upload = await alice.chat.uploadAsset(
+        room,
+        'pending.txt',
+        Uint8List.fromList(utf8.encode('pending')),
+        metadata: {'pending_since': '2026-12-10T08:30:00.000Z'},
+      );
+      final info = await alice.client.storage
+          .from('chats_assets')
+          .info(upload.path!);
+      expect(info.metadata?['pending_since'], '2026-12-10T08:30:00.000Z');
+    });
+
     test('forwarded messages keep their origin and attachments', () async {
       final target = await alice.chat.createGroupRoom(
         name: 'Forward target',
