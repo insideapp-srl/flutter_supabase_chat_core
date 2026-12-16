@@ -1,6 +1,8 @@
 ---
 id: supabase-views
-title: Database Views
+title: Supabase views for rooms and messages
+sidebar_label: Database Views
+description: "The security_invoker Postgres views the Flutter client reads: rooms with members and unread count, and messages, with RLS applied to the caller."
 ---
 
 The client reads rooms and messages through two views defined in `example/utils/sql/05_database_view.sql`. Both are `security_invoker`, so the RLS policies of the underlying tables apply to the caller.

@@ -1,6 +1,8 @@
 ---
 id: supabase-realtime
-title: Realtime
+title: Supabase Realtime for Flutter chat
+sidebar_label: Realtime
+description: "How the chat uses Supabase Realtime: private Broadcast channels for messages and typing, Presence for online status, authorized by RLS policies."
 ---
 
 The package uses [Supabase Realtime](https://supabase.com/docs/guides/realtime) Broadcast and Presence, always on **private** channels authorized by RLS policies on `realtime.messages`:

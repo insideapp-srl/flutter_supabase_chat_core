@@ -1,6 +1,8 @@
 ---
 id: supabase-indexes
-title: Database Indexes
+title: Chat database indexes and partitioning
+sidebar_label: Database Indexes
+description: "Indexes, UUIDv7 ids and weekly partitions that keep a Supabase chat database fast as the message history grows."
 ---
 
 ## Ids: uuid v7

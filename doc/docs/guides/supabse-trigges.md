@@ -1,6 +1,8 @@
 ---
 id: supabase-triggers
-title: Database Triggers
+title: Supabase database triggers for chat
+sidebar_label: Database Triggers
+description: "Postgres triggers behind the Supabase chat: profile creation on sign-up, last message, message status, media cleanup and Realtime broadcast."
 ---
 
 `example/utils/sql/02_database_trigger.sql` defines the triggers below. Row-level triggers on the partitioned `chats.messages` apply to every partition automatically (Postgres 13+), so they are defined once on the parent table.
