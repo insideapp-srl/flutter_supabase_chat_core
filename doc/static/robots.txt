@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flutter-supabase-chat-core.insideapp.it/sitemap.xml

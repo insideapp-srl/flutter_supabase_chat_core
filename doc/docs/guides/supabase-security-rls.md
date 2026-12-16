@@ -1,6 +1,8 @@
 ---
 id: supabase-security
-title: Security Rules
+title: Supabase RLS policies for chat
+sidebar_label: Security Rules
+description: "Row Level Security policies that protect a Supabase chat: who can read and write users, rooms, members, messages, storage files and Realtime channels."
 ---
 
 `example/utils/sql/03_database_policy.sql` and `04_storage.sql` protect every table, bucket and Realtime channel with [Postgres Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security). Both scripts are idempotent: every function is replaced and every policy dropped and recreated.

@@ -1,6 +1,8 @@
 ---
 id: supabase-package-installation
-title: Package installation
+title: Install flutter_supabase_chat_core
+sidebar_label: Package installation
+description: "Add flutter_supabase_chat_core and supabase_flutter to your Flutter app: required Dart and Flutter versions, dependencies and Supabase initialization."
 ---
 
 This package depends on [supabase_flutter](https://pub.dev/packages/supabase_flutter): follow its [instructions](https://supabase.com/docs/reference/dart/introduction) to add Supabase to your app.

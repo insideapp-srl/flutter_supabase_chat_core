@@ -1,6 +1,8 @@
 ---
 id: supabase-usage
-title: Usage
+title: Use Supabase chat in a Flutter app
+sidebar_label: Usage
+description: "Build a chat with flutter_chat_ui and Supabase: users, rooms, messages, attachments, reactions, search and online status, with Dart examples."
 ---
 
 :::info

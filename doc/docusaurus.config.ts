@@ -9,6 +9,9 @@ const config: Config = {
 
     url: 'https://flutter-supabase-chat-core.insideapp.it',
     baseUrl: '/',
+    // GitHub Pages serves every page with a trailing slash and redirects the other form: canonical links,
+    // sitemap and internal links must use the same URL.
+    trailingSlash: true,
 
     organizationName: 'insideapp-srl',
     projectName: 'flutter_supabase_chat_core',
@@ -24,6 +27,28 @@ const config: Config = {
                 sizes: '180x180',
                 href: '/img/apple-touch-icon.png',
             },
+        },
+        {
+            tagName: 'script',
+            attributes: {type: 'application/ld+json'},
+            innerHTML: JSON.stringify({
+                '@context': 'https://schema.org',
+                '@type': 'SoftwareSourceCode',
+                name: 'flutter_supabase_chat_core',
+                description:
+                    'Open-source Flutter package that adds real-time chat to an app with a Supabase backend.',
+                url: 'https://flutter-supabase-chat-core.insideapp.it/',
+                codeRepository: 'https://github.com/insideapp-srl/flutter_supabase_chat_core',
+                sameAs: 'https://pub.dev/packages/flutter_supabase_chat_core',
+                programmingLanguage: 'Dart',
+                runtimePlatform: 'Flutter',
+                author: {
+                    '@type': 'Organization',
+                    '@id': 'https://insideapp.it/#organization',
+                    name: 'InsideApp S.r.l.',
+                    url: 'https://insideapp.it/',
+                },
+            }),
         },
     ],
 
@@ -97,7 +122,7 @@ const config: Config = {
                     items: [
                         {
                             label: 'InsideApp',
-                            href: 'https://www.insideapp.it/',
+                            href: 'https://insideapp.it/',
                         },
                         {
                             label: 'GitHub',

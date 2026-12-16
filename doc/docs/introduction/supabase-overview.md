@@ -1,8 +1,12 @@
 ---
 id: supabase-overview
-title: Overview
+title: Flutter chat with a Supabase backend
+sidebar_label: Overview
+description: "Add real-time chat to a Flutter app with Supabase: rooms, reactions, replies, attachments and online status, built on flutter_chat_ui and flutter_chat_core."
 slug: /
 ---
+
+`flutter_supabase_chat_core` adds real-time chat to a Flutter app, with Supabase as the backend.
 
 Have you ever wanted to implement a chat in your application? Do you think it's difficult and complex?
 

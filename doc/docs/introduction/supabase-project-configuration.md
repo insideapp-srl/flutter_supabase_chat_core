@@ -1,6 +1,8 @@
 ---
 id: supabase-project-configuration
-title: Supabase project preparation
+title: Set up a Supabase project for chat
+sidebar_label: Supabase project preparation
+description: "Prepare a Supabase project for a Flutter chat app: SQL scripts for tables, triggers, RLS policies, storage and views, and the exposed chats schema."
 ---
 
 The database is set up by the SQL scripts in [`example/utils/sql`](https://github.com/insideapp-srl/flutter_supabase_chat_core/tree/main/example/utils/sql), applied in this order:
