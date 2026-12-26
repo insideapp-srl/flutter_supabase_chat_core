@@ -51,13 +51,16 @@ jobs:
       - name: Unit tests
         run: flutter test --no-pub --exclude-tags integration --coverage
 
-      # The 10 points of the example/screenshots check are only granted on
-      # pub.dev: any other lost point fails the job.
+      # 20 points are expected to be lost, any other lost point fails the job:
+      # - 10 for the example/screenshots check, only granted on pub.dev;
+      # - 10 for WASM: since pana 0.23.20 a `dart.library.js` conditional
+      #   import counts as incompatible, and pointycastle 4.0.0 (transitive,
+      #   through supabase_flutter) has one. Back to 10 once it is fixed.
       - name: pub.dev score (pana)
         if: matrix.flutter == 'stable'
         run: |
           dart pub global activate pana
-          pana --no-warning --exit-code-threshold 10 .
+          pana --no-warning --exit-code-threshold 20 .
 
   integration:
     name: Database and integration tests

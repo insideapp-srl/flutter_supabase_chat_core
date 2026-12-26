@@ -11,9 +11,9 @@ Requirements: `Dart >=3.9.0` and `Flutter >=3.35.0`.
 
 ```yaml
 dependencies:
-  flutter_supabase_chat_core: ^2.0.0
-  supabase_flutter: ^2.17.2
-  uuid: ^4.5.1
+  flutter_supabase_chat_core: ^2.1.1
+  supabase_flutter: ^2.18.6
+  uuid: ^4.7.0
 
   # Optional, for the ready-made UI:
   flutter_chat_ui: ^2.11.1

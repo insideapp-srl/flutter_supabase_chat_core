@@ -1,3 +1,21 @@
+## [2.1.1] - 2026-12-26
+#### [@rickypid](https://github.com/rickypid)
+
+Maintenance release: no API or database changes.
+
+### Dependencies
+
+* Raised the minimum versions to the latest compatible releases:
+  `supabase_flutter: ^2.18.6` (was `^2.18.3`) and `uuid: ^4.7.0` (was
+  `^4.6.0`). SDK constraints are unchanged (Dart `>=3.9.0`, Flutter
+  `>=3.35.0`).
+* Example: `file_picker: ^13.6.3`, `file_saver: ^0.9.1`, `http: ^1.7.0`,
+  `material_ui: ^1.14.0`, `path_provider: ^2.1.7`, `provider: ^6.1.6`,
+  `supabase_flutter: ^2.18.6` and `uuid: ^4.7.0`.
+* Documentation site: TypeScript 7.1. Transitive dependencies updated to fix
+  the npm advisories on `domutils`, `parse5` and
+  `postcss-selector-parser` (`npm audit`: 0 vulnerabilities).
+
 ## [2.1.0] - 2026-12-10
 #### [@rickypid](https://github.com/rickypid)
 
