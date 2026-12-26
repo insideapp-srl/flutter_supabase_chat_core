@@ -1,3 +1,21 @@
+## [2.1.2] - 2026-12-26
+#### [@rickypid](https://github.com/rickypid)
+
+Maintenance release: only the example and the documentation changed.
+
+### Fixed
+
+* Example: the Android app builds again with current JDKs (Gradle 9.5.0,
+  Android Gradle Plugin 9.3.1, Kotlin 2.4.20, Java 17 bytecode). Gradle 7.6.3
+  didn't support the JDK bundled with Android Studio.
+
+### Docs
+
+* README, migration guide and example README no longer say that the example
+  pins `flutter_chat_ui` below 2.12: since 2.12.0 import
+  `package:material_ui/material_ui.dart` in your app instead of
+  `package:flutter/material.dart`.
+
 ## [2.1.1] - 2026-12-26
 #### [@rickypid](https://github.com/rickypid)
 

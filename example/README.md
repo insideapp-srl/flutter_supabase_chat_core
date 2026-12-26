@@ -67,12 +67,11 @@ replies, reactions, a pinned message, unread messages and a voice message.
 
 ## Notes
 
-- `flutter_chat_ui` is pinned to `'>=2.11.1 <2.12.0'`: 2.12.0 moved the
-  `Composer` to the experimental `material_ui` package, which crashes inside a
-  standard `Scaffold` ("No Material widget found").
-- `ChatTheme` is built field by field in `lib/src/theme/app_theme.dart`:
-  since `flutter_chat_core` 2.9.1 `ChatTheme.fromThemeData` takes a
-  `material_ui` theme, not Flutter's `ThemeData`.
+- `flutter_chat_ui` 2.12 builds on `material_ui`: the whole app imports
+  `package:material_ui/material_ui.dart` instead of
+  `package:flutter/material.dart`, otherwise the composer crashes ("No
+  Material widget found"). It needs Flutter 3.47 or newer.
+- `ChatTheme` is built field by field in `lib/src/theme/app_theme.dart`.
 - Voice messages use a custom `AudioMessageBubble`
   (`lib/src/widgets/audio_message_bubble.dart`): the published
   `flyer_chat_audio_message` package has no usable widget yet.
