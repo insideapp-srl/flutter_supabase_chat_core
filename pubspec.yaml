@@ -2,7 +2,7 @@ name: flutter_supabase_chat_core
 description: >
   Actively maintained, community-driven Supabase BaaS for chat applications
   with an optional chat UI.
-version: 2.1.0
+version: 2.1.1
 homepage: https://flutter-supabase-chat-core.insideapp.it
 repository: https://github.com/insideapp-srl/flutter_supabase_chat_core
 issue_tracker: https://github.com/insideapp-srl/flutter_supabase_chat_core/issues
@@ -23,8 +23,8 @@ dependencies:
   flutter_chat_core: ^2.9.1
   meta: ^1.16.0
   mime: '>=1.0.2 <3.0.0'
-  supabase_flutter: ^2.18.3
-  uuid: ^4.6.0
+  supabase_flutter: ^2.18.6
+  uuid: ^4.7.0
   web: ^1.1.1
 
 dev_dependencies:

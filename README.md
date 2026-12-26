@@ -110,9 +110,9 @@ Flyer Chat is a platform for creating in-app chat experiences using Flutter. Thi
 
 ```yaml
 dependencies:
-  flutter_supabase_chat_core: ^2.0.2
-  supabase_flutter: ^2.18.3
-  uuid: ^4.6.0
+  flutter_supabase_chat_core: ^2.1.1
+  supabase_flutter: ^2.18.6
+  uuid: ^4.7.0
 
   # Optional, for the ready-made UI:
   flutter_chat_ui: ^2.11.1
