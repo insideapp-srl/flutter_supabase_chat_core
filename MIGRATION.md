@@ -30,12 +30,14 @@ dependencies:
 
 Minimum SDKs are now `Dart >=3.9.0` and `Flutter >=3.35.0`.
 
-`flutter_chat_ui` 2.12.0 moved its `Composer` to the experimental
-`material_ui` package, which crashes inside a standard `Scaffold` ("No
-Material widget found"); the example pins `'>=2.11.1 <2.12.0'`. For the same
-reason, since `flutter_chat_core` 2.9.1 `ChatTheme.fromThemeData` takes a
-`material_ui` theme, not Flutter's `ThemeData`: build the `ChatTheme`
-yourself (see `example/lib/src/theme/app_theme.dart`).
+Since 2.12.0 `flutter_chat_ui` (and the `flyer_chat_*_message` packages)
+build on [`material_ui`](https://pub.dev/packages/material_ui), which needs
+Flutter 3.47 or newer. An app built with `package:flutter/material.dart`
+crashes in the composer ("No Material widget found"): import
+`package:material_ui/material_ui.dart` instead, as the example does. If you
+can't yet, pin `flutter_chat_ui: '>=2.11.1 <2.12.0'`. Since
+`flutter_chat_core` 2.9.1 `ChatTheme.fromThemeData` takes the `material_ui`
+`ThemeData` too.
 
 ## Dart API
 

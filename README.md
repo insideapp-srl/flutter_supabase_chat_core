@@ -121,7 +121,7 @@ dependencies:
   flyer_chat_file_message: ^2.4.0
 ```
 
-`flutter_chat_ui` 2.x ships no renderer for images or files (only a minimal text fallback): add one `flyer_chat_*_message` package per message type you use. The example app pins `flutter_chat_ui: '>=2.11.1 <2.12.0'`: 2.12.0 moved the `Composer` to the experimental `material_ui` package, which crashes inside a standard `Scaffold` ("No Material widget found").
+`flutter_chat_ui` 2.x ships no renderer for images or files (only a minimal text fallback): add one `flyer_chat_*_message` package per message type you use. Since 2.12.0 `flutter_chat_ui` builds on [`material_ui`](https://pub.dev/packages/material_ui) (Flutter 3.47 or newer): import `package:material_ui/material_ui.dart` in your app instead of `package:flutter/material.dart`, as the example app does, otherwise the composer crashes ("No Material widget found").
 
 ## Supabase setup
 
