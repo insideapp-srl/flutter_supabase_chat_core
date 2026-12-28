@@ -24,6 +24,9 @@
   <a href="https://github.com/insideapp-srl/flutter_supabase_chat_core/blob/main/LICENSE">
     <img alt="License" src="https://img.shields.io/github/license/insideapp-srl/flutter_supabase_chat_core" />
   </a>
+  <a href="https://ko-fi.com/insideappsrl">
+    <img alt="Support on Ko-fi" src="https://img.shields.io/badge/support-Ko--fi-ff5e5b?logo=kofi&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
